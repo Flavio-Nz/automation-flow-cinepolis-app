@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Automatización de Alimentos Cinépolis con Appium
 
 ## Descripción del Proyecto
@@ -98,3 +99,7 @@ Los resultados brutos de Allure se encuentran en `build/allure-results`.
 #### Reporte PDF
 
 Al finalizar la ejecución completa de la suite, se genera automáticamente un reporte consolidado en `build/reports/suite/TestReport.pdf`, el cual incluye los resultados de todas las pruebas y las evidencias de los fallos.
+=======
+# automation-flow-cinepolis-app
+This repository contains a demonstration of an automated end-to-end booking flow for an Android application.
+>>>>>>> 856cf15222c22e1e2017e9ac016c3aa224bb905c
